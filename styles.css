@@ -57,3 +57,12 @@ button:active{
 .operator-btn:active{
     background-color: hsl(39, 100%, 80%);
 }
+.erase-btn{
+    background-color: hsl(0, 100%, 60%);
+}
+.erase-btn:hover{
+    background-color: hsl(0, 100%, 70%);
+}
+.erase-btn:active{
+    background-color: hsl(0, 100%, 80%);
+}
